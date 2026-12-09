@@ -32,7 +32,7 @@
 
         if ($result) {
             echo "Data updated successfully";
-            //  header("Location: index.php");
+            //  header("Location: index.html");
             echo "<meta http-equiv=\"refresh\" content=\"0;URL=dashboard.php\">";
         } else {
             echo "Error updating data: " . mysqli_error($conn);

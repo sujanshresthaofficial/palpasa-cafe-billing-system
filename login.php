@@ -257,7 +257,7 @@
     <header>
         <div class="login-header">
             <div class="logo">
-                <a href="index.php">
+                <a href="index.html">
                     <img src="assets/palpasa-café-logo.png" alt="Palpasa Café">
                 </a>
             </div>
